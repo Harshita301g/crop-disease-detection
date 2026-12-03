@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+data/*
+!data/README.md
+models/*
+!models/.gitkeep
+reports/*
+!reports/.gitkeep

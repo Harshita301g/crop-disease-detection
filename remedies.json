@@ -1,0 +1,11 @@
+{
+  "Tomato___Late_blight": "Remove and destroy infected leaves. Avoid overhead watering. Apply a copper-based or mancozeb fungicide as per label, and improve air circulation.",
+  "Tomato___Early_blight": "Remove lower infected leaves, rotate crops, mulch to stop soil splash, and apply a suitable fungicide (e.g. chlorothalonil or mancozeb) as per label.",
+  "Tomato___Leaf_Mold": "Reduce humidity, space plants for airflow, avoid wetting leaves, and use a recommended fungicide if severe.",
+  "Tomato___Bacterial_spot": "Use disease-free seed, avoid working with wet plants, and apply copper-based bactericide as per label.",
+  "Potato___Early_blight": "Use certified seed, rotate crops, keep plants well fertilized, and apply a protectant fungicide as per label.",
+  "Potato___Late_blight": "Destroy infected plants, avoid overhead irrigation, and apply a systemic fungicide quickly. Do not store infected tubers.",
+  "Apple___Apple_scab": "Rake and destroy fallen leaves, prune for airflow, and apply a fungicide in early spring as per label.",
+  "Corn_(maize)___Common_rust_": "Plant resistant hybrids and apply a fungicide if infection is early and severe.",
+  "_default": "Isolate affected plants, remove badly infected leaves, avoid overhead watering, and consult your local agriculture officer (Krishi Vigyan Kendra) for the right treatment for this disease."
+}
